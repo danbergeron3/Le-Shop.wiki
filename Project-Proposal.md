@@ -1,6 +1,6 @@
 # Mission Statement
 
-##Mission Statement
+## Mission Statement
 We aim to create an eCommerce mobile application and will be focusing on front-end
 development while incorporating most topics from class. We aim to make multiple screens
 consisting of the home, catalog, cart, and item screen. We will use a database to store our items,
@@ -33,8 +33,8 @@ to help our users navigate between each screen. On our top bar, we will have a b
 will return you to the previous screen, and a cart button, which will take you to the screen that has
 all the items you placed in your cart.
 
-##Proposed Tasks
-###Task 1 – Basic navigation
+## Proposed Tasks
+### Task 1 – Basic navigation
 Our first task is to create the different fragments and navigation. We will need to 
 create blank fragments for each of our separate pages and create placeholder text 
 2
@@ -45,20 +45,20 @@ inside of the `/src/main/res/menu` directory. The toolbar will have one item for
 cart button as well as the name of our app “Sahara”, and the drawer will have access 
 to the catalog, cart, and promotional deals. Clicking the app name “Sahara” on the 
 tool bar will bring you back to the home page.
-###Task 2 – Item fragment
+### Task 2 – Item fragment
 Our second task is to create our item fragment. This is essential to create in the 
 beginning stages because it also dictates how the rest of our fragments appear. We 
 can include a picture of the item, the cost, an add to cart button, and a short 
 description of the item for each item. In the beginning stages of our application, we 
 will use hardcoded values for the items, but we will change the source of the items 
 once we create the database integration. 
-###Task 3 – Catalog fragments
+### Task 3 – Catalog fragments
 After creating our item fragment, we will focus a lot of time on our catalog fragment. 
 This fragment will include a scrollable view of the items. Each row will have 2 
 items, and each item will show a small image, the name of the item, and the price. 
 Clicking any of the items will bring you to the item fragment with information 
 pertaining to the clicked item. 
-###Task 4 – home fragment
+### Task 4 – home fragment
 Our home fragment will contain a button with the image of promotional sales for 
 the current season. Clicking on this button will direct you to the catalog screen with 
 specific filters to show the current promotion’s items. Below the promotions button, 
@@ -80,7 +80,7 @@ of tasks 5 and 6. We can do that with SQLite to save all our items along with th
 descriptions. This part of the project will require us to create the database, but also 
 to integrate all our frontend elements to use the data within SQLite.
 
-##Possible Learning Efforts 
+## Possible Learning Efforts 
 The new topics we need to learn for this project come from the extra task of creating and 
 integrating an SQLite database into our application. We would need to learn how to represent data 
 within relational databases, how to insert, manipulate and delete data, and how to integrate the 
@@ -88,7 +88,7 @@ within relational databases, how to insert, manipulate and delete data, and how 
 items in our database with the rest of the application. We will also use this database to manipulate 
 the items shown in the catalog with a search bar and additional filters.
 
-##Proposed Timeline to Complete Tasks
+## Proposed Timeline to Complete Tasks
 Task Start Date End Date
 Basic navigation 11/18/2023 11/17/2023
 Item fragment 11/18/2023 11/24/2023
@@ -99,7 +99,7 @@ Database integration 11/26/2023 11/9/2023
 Some of our task’s dates overlap with each other. This is because those responsible with
 the frontend and backend will be working at the same time.
 
-##Plan for Collaborative Work
+## Plan for Collaborative Work
 Our group is planning to divide the work by frontend and backend tasks. For the front end,
 Daniel and Nish will work on creating the different fragments, while Danny and Ryan will work
 on creating and integrating the database within the project. These are rough responsibilities of each
