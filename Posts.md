@@ -1,4 +1,4 @@
-# Blog posts
+# Blog Posts
 ### serves a back up and proof of work.
 _Add Below:_
 
