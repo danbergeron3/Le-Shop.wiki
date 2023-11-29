@@ -1,5 +1,5 @@
 # Posts
-### serves a back up and proof of work.
+### Serves a back up and proof of work.
 _Add Below:_
 
 _11/29/2023 - danbergeron3_
