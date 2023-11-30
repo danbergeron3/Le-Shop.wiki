@@ -9,3 +9,6 @@ _11/29/2023 - danbergeron3_
 For the first couple of weeks I worked with Ryan on creating our Database. Ryan and I sketched out the database in an E/R diagram and then I translated that into a database using SQLiteStudio. Ryan wrote a DatabaseHelper class which I edited a little and now I am outlining an Adapter class that will be a layer of abstraction between the code and the database. Ryan and I will both work on that class.
 
 Besides the database, I outlined a few function stubs for helper functions that will be used in the future.
+
+Here is the ER Diagram:
+![databaseERdiagram](https://github.com/danbergeron3/Le-Shop/assets/53062712/bc749e9c-f17f-4eec-abb7-f27ac02d52f0)
