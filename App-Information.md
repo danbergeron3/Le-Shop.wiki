@@ -9,6 +9,7 @@ Information stored for each shop item.
 # Font
 ## Lato
 We will use the **Lato** font all rules for how it should be styled are below. Font can be found app/src/main/res/font.
+<br /> Use android:fontFamily to set font.
 ## **Rules:**
 * Page titles should be 20sp
 * Paragraph text should be 14sp  
