@@ -6,7 +6,10 @@ Information stored for each shop item.
 * Price 
 * Description 
 
-# Font Rules
+# Font
+## Lato
+We will use the **Lato** font all rules for how it should be styled are below. Font can be found app/src/main/res/font.
+## **Rules:**
 * Page titles should be 20sp
 * Paragraph text should be 14sp  
 * List titles should be 14sp and should show importance using medium weight
