@@ -5,3 +5,6 @@ Link and a brief description
 
 How we modeled our fonts:<br /> 
 [https://www.learnui.design/blog/android-material-design-font-size-guidelines.html](https://www.learnui.design/blog/android-material-design-font-size-guidelines.html)
+
+<br />Spinner Documentation <br />
+[https://developer.android.com/develop/ui/views/components/spinner](https://developer.android.com/develop/ui/views/components/spinner)
